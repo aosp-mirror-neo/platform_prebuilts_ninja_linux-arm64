@@ -5,9 +5,9 @@
   <default revision="master" remote="aosp" sync-j="4" />
   <superproject name="platform/superproject" remote="aospsuperproject" />
   <project path="external/ninja" name="platform/external/ninja" revision="097658f21e11a509e69e68f0565c5393151cf811" />
-  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" revision="72fd60693040cb2def78dc8d82b2717f923313c2" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" revision="9c95027ed2ce2e97a35d597ed1012a6aecb80763" />
   <project path="prebuilts/clang/host/linux-arm64" name="platform/prebuilts/clang/host/linux-arm64" revision="198cef08637a6133e98b4a80e36f0ca35775fa9a" />
-  <project path="prebuilts/cmake/linux-arm64" name="platform/prebuilts/cmake/linux-arm64" revision="b718c95519b349aab4e1491c0c132f5e2306e8cc" />
-  <project path="prebuilts/ninja/linux-arm64" name="platform/prebuilts/ninja/linux-arm64" revision="6055f5cf4479ae8d0e6efef096d0543d9d5af6fe" />
-  <project path="toolchain/ndk-kokoro" name="toolchain/ndk-kokoro" revision="a88df2d5271cbf4b476624c02e69d620c3485347" />
+  <project path="prebuilts/cmake/linux-arm64" name="platform/prebuilts/cmake/linux-arm64" revision="5dee08b343f84461df7bb7e00f3350b67af4cab0" />
+  <project path="prebuilts/ninja/linux-arm64" name="platform/prebuilts/ninja/linux-arm64" revision="99db7d37ce75c18bbcc5f4f070fb799947c621c3" />
+  <project path="toolchain/ndk-kokoro" name="toolchain/ndk-kokoro" revision="f71eb25ea79c56f54b3cdc0f319ac2e7f0efaf1b" />
 </manifest>
